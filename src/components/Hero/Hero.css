@@ -1,0 +1,85 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Great+Vibes&family=Inter:wght@300;400;500&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+/* ==================== Slider Animation ==================== */
+
+.beauty-product-animate {
+  animation: beautyProductSlide 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.beauty-copy-animate {
+  animation: beautyTextSlide 0.85s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes beautyProductSlide {
+  0% {
+    opacity: 0;
+    transform: translateX(-26px) scale(0.96) rotate(-2deg);
+    filter: blur(8px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateX(0) scale(1) rotate(0deg);
+    filter: blur(0);
+  }
+}
+
+@keyframes beautyTextSlide {
+  0% {
+    opacity: 0;
+    transform: translateY(24px);
+    filter: blur(8px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+/* ==================== Mobile Animation Fix ==================== */
+
+@media (max-width: 767px) {
+  @keyframes beautyProductSlide {
+    0% {
+      opacity: 0;
+      transform: translateX(-50%) translateY(20px) scale(0.94) rotate(-2deg);
+      filter: blur(8px);
+    }
+
+    100% {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0) scale(1) rotate(0deg);
+      filter: blur(0);
+    }
+  }
+
+  @keyframes beautyTextSlide {
+    0% {
+      opacity: 0;
+      transform: translateX(-50%) translateY(20px);
+      filter: blur(8px);
+    }
+
+    100% {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+      filter: blur(0);
+    }
+  }
+}
+
+@keyframes beautyCartToastLine {
+  from {
+    transform: scaleX(1);
+  }
+
+  to {
+    transform: scaleX(0);
+  }
+}
